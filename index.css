@@ -1,0 +1,62 @@
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+.nav-links li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+.search-signin {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.linka{
+    background-color: rgba(9, 183, 9, 0.717);
+    color: white;
+    border-radius: 40px;
+    padding: 10px 20px;
+    text-decoration: none;  
+}
+.linke{
+    background-color: transparent;
+    color:black;
+    padding: 10px 20px;
+    text-decoration: none;  
+}
+.search-bar {
+  width: 0;
+  opacity: 0;
+  border: 1px solid #ccc;
+  padding: 5px 0;
+  transition: width 0.4s ease, opacity 0.3s ease;
+  overflow: hidden;
+  outline: none;
+}
+
+/* This class will be added by JavaScript */
+.search-bar.active {
+  width: 200px;
+  opacity: 1;
+  padding: 5px 10px;
+}
+
+.magnifying-glass {
+  cursor: pointer;
+  font-size: 1.5rem;
+  vertical-align: middle;
+}
+.logo {
+ position: relative;
+        top: -25px; 
+}
