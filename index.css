@@ -10,6 +10,19 @@
     display: flex;
     gap: 20px;
 }
+.halinks{
+    background-color: transparent;
+    color: rgba(106, 114, 130);
+    opacity: 0.8;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-size: 1.1rem;  ;
+} 
+.halinks:hover {
+    background-color: transparent;
+    color: black;);
+    border-radius: 40px;
+}
 .nav-links li a {
     text-decoration: none;
     color: #333;
@@ -59,4 +72,39 @@
 .logo {
  position: relative;
         top: -25px; 
+}
+.footer-content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    background-color: rgba(39, 46, 40);
+    with: 100%;
+}
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin-bottom: 20px;
+}
+hr {
+  color: rgba(61, 62, 62, 0);
+  border: none;
+  height: 2px;
+}
+.footer-nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    justify-content: space-evenly;
+    position: relative;
+    left: -50px;
+}
+.fanchor{
+  color: white;
+  text-decoration: none;
+}
+
+.fp{
+  color: white;
 }
